@@ -1,1 +1,2 @@
-It is a Zepto (quick delivary app)
+It is a Zepto's (quick delivary app) Clone
+
