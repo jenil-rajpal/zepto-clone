@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Zepto - Grocery Delivery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <div class="logo">zepto</div>
+
+        <div class="location">
+            <h4>Delivery in 10 minutes</h4>
+            <p>Ahmedabad, Gujarat</p>
+        </div>
+
+        <input type="text" placeholder="Search for groceries..." id="search">
+
+        <button class="login">Login</button>
+
+        <button class="cart" onclick="showCart()">
+            🛒 Cart (<span id="cart-count">0</span>)
+        </button>
+    </header>
+
+    <!-- Banner -->
+    <section class="banner">
+        <div>
+            <h1>Groceries delivered in minutes!</h1>
+            <p>Fresh products at your doorstep.</p>
+            <button onclick="scrollProducts()">Shop Now</button>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+        <h2>Shop by Category</h2>
+
+        <div class="category-list">
+            <div>🥦<p>Vegetables</p></div>
+            <div>🍎<p>Fruits</p></div>
+            <div>🥛<p>Dairy</p></div>
+            <div>🍞<p>Bakery</p></div>
+            <div>🍫<p>Snacks</p></div>
+            <div>🥤<p>Drinks</p></div>
+        </div>
+    </section>
+
+    <!-- Products -->
+    <section class="products" id="products">
+
+        <h2>Popular Products</h2>
+
+        <div class="product-list">
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1568909344668-6f14a07b56f7?w=300" alt="Burger">
+                <h3>Burger</h3>
+                <p>₹99</p>
+                <button onclick="addToCart('Burger',99)">Add</button>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=300" alt="Vegetables">
+                <h3>Fresh Vegetables</h3>
+                <p>₹60</p>
+                <button onclick="addToCart('Fresh Vegetables',60)">Add</button>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?w=300" alt="Milk">
+                <h3>Milk</h3>
+                <p>₹30</p>
+                <button onclick="addToCart('Milk',30)">Add</button>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?w=300" alt="Bread">
+                <h3>Bread</h3>
+                <p>₹40</p>
+                <button onclick="addToCart('Bread',40)">Add</button>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=300" alt="Donut">
+                <h3>Donut</h3>
+                <p>₹50</p>
+                <button onclick="addToCart('Donut',50)">Add</button>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1570197788417-0e82375c9371?w=300" alt="Juice">
+                <h3>Juice</h3>
+                <p>₹80</p>
+                <button onclick="addToCart('Juice',80)">Add</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Cart -->
+    <section class="cart-section" id="cart-section">
+        <h2>My Cart</h2>
+        <div id="cart-items">Your cart is empty.</div>
+        <h3>Total: ₹<span id="total">0</span></h3>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2>zepto</h2>
+        <p>Groceries delivered to your doorstep.</p>
+        <p>© 2026 Zepto Clone | Student Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
